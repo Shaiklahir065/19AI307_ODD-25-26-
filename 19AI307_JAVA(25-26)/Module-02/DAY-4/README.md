@@ -21,8 +21,8 @@ To write a Java program to demonstrate variable scope and the use of a construct
  ```
 /*
 Program to implement a Variable scope and Constructor using Java
-Developed by:  Dharini.S
-RegisterNumber: 212224040072
+Developed by:  shaik lahir
+RegisterNumber: 212224240148
 */
 ```
 
