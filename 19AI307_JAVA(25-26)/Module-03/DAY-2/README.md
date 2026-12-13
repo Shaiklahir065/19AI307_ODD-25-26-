@@ -22,8 +22,8 @@ To write a Java program demonstrating runtime polymorphism using method overridi
  ```
 /*
 Program to implement a Polymorphism using Java
-Developed by: Dharini.S
-RegisterNumber: 212224040072
+Developed by: shaiklahir
+RegisterNumber: 212224240148
 */
 ```
 
