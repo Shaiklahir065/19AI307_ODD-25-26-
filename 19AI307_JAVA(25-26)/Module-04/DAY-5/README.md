@@ -30,8 +30,8 @@ To write a Java program that demonstrates a Behavioral Pattern using the Factory
  ```
 /*
 Program to implement a Behaviour Pattern using Java
-Developed by: Dharini.S
-RegisterNumber:212224040072
+Developed by: shaik lahir
+RegisterNumber:212224240148
 */
 ```
 
