@@ -26,8 +26,8 @@ To write a Java program that reads a text file and counts the number of words pr
  ```
 /*
 Program to implement a File Handling using Java
-Developed by: Dharini.S
-RegisterNumber:212224040072
+Developed by: shaik lahir
+RegisterNumber:212224240148
 */
 ```
 
