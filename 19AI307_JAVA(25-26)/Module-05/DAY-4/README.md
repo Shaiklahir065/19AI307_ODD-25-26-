@@ -24,8 +24,8 @@ To write a Java program that demonstrates thread priority by creating two thread
  ```
 /*
 Program to implement a Thread Priority Concept using Java
-Developed by: Dharini.S
-RegisterNumber: 212224040072 
+Developed by: shaik lahir
+RegisterNumber: 212224240148
 */
 ```
 
