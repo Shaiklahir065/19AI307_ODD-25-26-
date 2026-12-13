@@ -23,8 +23,8 @@ To implement Abstraction in Java by defining an abstract class with abstract met
  ```
 /*
 Program to implement a Abstraction using Java
-Developed by: Dharini.S
-RegisterNumber:212224040072
+Developed by: shaiklahir
+RegisterNumber:212224240148
 */
 ```
 
