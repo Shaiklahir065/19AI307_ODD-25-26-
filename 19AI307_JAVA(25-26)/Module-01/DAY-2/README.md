@@ -44,8 +44,8 @@ To write a Java program that uses conditional statements to determine the state 
  ```
 /*
 Program to implement a conditional statement using Java
-Developed by: Dharini.S
-RegisterNumber: 212224040072
+Developed by: shaiklahir
+RegisterNumber: 212224240148
 */
 ```
 
