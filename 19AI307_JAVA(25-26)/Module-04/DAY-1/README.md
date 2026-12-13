@@ -21,8 +21,8 @@ To write a Java program to demonstrate NullPointerException when calling .toStri
  ```
 /*
 Program to implement a Exception Handling using Java
-Developed by: SARANYA AV
-RegisterNumber:212224040297 
+Developed by: Shaik lahir
+RegisterNumber:212224240148
 */
 ```
 
