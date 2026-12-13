@@ -46,8 +46,8 @@ To write a Java program that reads two integer numbers from the user and perform
  ```
 /*
 Program to implement variables and Operators using Java
-Developed by: Dharini.S
-RegisterNumber: 212224040072
+Developed by: shaiklahir
+RegisterNumber: 212224240148
 */
 ```
 
