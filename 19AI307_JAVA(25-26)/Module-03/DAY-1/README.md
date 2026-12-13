@@ -21,8 +21,8 @@ To write a Java program demonstrating Inheritance and Aggregation by creating su
  ```
 /*
 Program to implement a Inheritance and Aggregation using Java
-Developed by: SARANYA AV
-RegisterNumber: 212224040297
+Developed by: Shaiklahir
+RegisterNumber: 212224240148
 */
 ```
 
