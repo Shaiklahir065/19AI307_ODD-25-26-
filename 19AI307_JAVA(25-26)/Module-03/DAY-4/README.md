@@ -24,8 +24,8 @@ StrictJudge: WIN if diff ≥ 10, DRAW if < 10
  ```
 /*
 Program to implement a Interface using Java
-Developed by: Dharini.S
-RegisterNumber:212224040072
+Developed by: shaiklahir
+RegisterNumber:212224240148
 */
 ```
 
