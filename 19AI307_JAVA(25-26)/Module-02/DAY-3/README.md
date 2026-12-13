@@ -24,8 +24,8 @@ To write a Java program that demonstrates the use of access specifiers, specific
  ```
 /*
 Program to implement a Access Specifiers using Java
-Developed by:  Dharini.S
-RegisterNumber:212224040072
+Developed by:  Shaik lahir
+RegisterNumber:212224240148
 */
 ```
 
