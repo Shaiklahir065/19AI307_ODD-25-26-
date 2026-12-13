@@ -28,8 +28,8 @@ To write a Java program that demonstrates the concept of Class and Object using 
  ```
 /*
 Program to implement a Class and Objects using Java
-Developed by: SARANYA AV
-RegisterNumber:212224040297
+Developed by: shaiklahir
+RegisterNumber:212224240148
 */
 ```
 
